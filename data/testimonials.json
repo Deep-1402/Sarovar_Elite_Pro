@@ -1,0 +1,74 @@
+[
+  {
+    "id": "t-01",
+    "authorName": "Rohan Patel",
+    "authorRole": "Family Stay · Sample Entry",
+    "authorPhotoUrl": null,
+    "rating": 5,
+    "text": "The interiors feel genuinely boutique for Navsari — our olive-sofa suite was spotless, quiet despite being right on NH 48, and the pure-veg Kathiyawadi dinner downstairs won over the whole family.",
+    "stayType": "Elite Room",
+    "date": "2026-12-10",
+    "source": "guest",
+    "isSample": true
+  },
+  {
+    "id": "t-02",
+    "authorName": "Neha Shah",
+    "authorRole": "Engagement Event · Sample Entry",
+    "authorPhotoUrl": null,
+    "rating": 5,
+    "text": "Having our outstation relatives stay in the same building as the banquet hall made everything effortless. The floral stage lighting and warm staff attention felt truly memorable.",
+    "stayType": "The Sarovar Grand",
+    "date": "2026-11-28",
+    "source": "guest",
+    "isSample": true
+  },
+  {
+    "id": "t-03",
+    "authorName": "Karan Mehta",
+    "authorRole": "Business Traveller · Sample Entry",
+    "authorPhotoUrl": null,
+    "rating": 5,
+    "text": "Easy Grid Road access, super clean rain-shower washroom, blackout curtains that actually work, and fast Wi-Fi. Easily my go-to stop between Surat and Vapi.",
+    "stayType": "Executive Room",
+    "date": "2026-11-18",
+    "source": "guest",
+    "isSample": true
+  },
+  {
+    "id": "t-04",
+    "authorName": "Jinal Desai",
+    "authorRole": "Dinner Guest · Sample Entry",
+    "authorPhotoUrl": null,
+    "rating": 4,
+    "text": "We have known Sarovar for Kathiyawadi classics for years — the new dining room feels upscale without losing that honest taste. Special Sarovar Elite Paneer and the mocktails stood out.",
+    "stayType": "Sarovar Kathiyawadi",
+    "date": "2026-11-05",
+    "source": "guest",
+    "isSample": true
+  },
+  {
+    "id": "t-05",
+    "authorName": "Amit Joshi",
+    "authorRole": "Weekend Getaway · Sample Entry",
+    "authorPhotoUrl": null,
+    "rating": 5,
+    "text": "The reception wave chandelier sets the tone the moment you walk in. Our Junior Suite lounge gave our parents space to relax while the balcony caught a lovely evening breeze.",
+    "stayType": "Junior Suite",
+    "date": "2026-10-29",
+    "source": "guest",
+    "isSample": true
+  },
+  {
+    "id": "t-06",
+    "authorName": "Priya Kulkarni",
+    "authorRole": "Private Celebration · Sample Entry",
+    "authorPhotoUrl": null,
+    "rating": 5,
+    "text": "Booked a 45-guest anniversary dinner — attentive service, warm table styling, and everyone kept complimenting the Sev Tomato, Bajra Rotla, and Jini Roll Dosa.",
+    "stayType": "The Heritage Salon",
+    "date": "2026-10-21",
+    "source": "guest",
+    "isSample": true
+  }
+]

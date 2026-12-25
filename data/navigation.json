@@ -1,0 +1,10 @@
+[
+  { "label": "Home", "href": "/" },
+  { "label": "Rooms", "href": "/rooms" },
+  { "label": "Banquets", "href": "/halls" },
+  { "label": "Dining", "href": "/dining" },
+  { "label": "Gallery", "href": "/gallery" },
+  { "label": "About", "href": "/about" },
+  { "label": "Reviews", "href": "/testimonials" },
+  { "label": "Contact", "href": "/contact" }
+]

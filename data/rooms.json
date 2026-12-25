@@ -1,0 +1,143 @@
+[
+  {
+    "id": "deluxe",
+    "category": "Deluxe",
+    "name": "Deluxe Room",
+    "tagline": "Warm walnut calm crafted for effortless rest",
+    "roomCount": 10,
+    "pricePerNight": 2499,
+    "priceUnit": "per night",
+    "maxGuests": 2,
+    "beds": "1 King Bed",
+    "sizeSqFt": 265,
+    "view": "City & Grid Rd",
+    "accentColor": "#3F5224",
+    "description": "Tailored in warm walnut wall paneling, blackout drapery, backlit headboard coves, and crisp high-thread-count linen — our Deluxe Room pairs quiet modern comfort with practical work-trip convenience.",
+    "amenities": [
+      "Air Conditioning",
+      "King Bed & Plush Linen",
+      "Private Marble Washroom",
+      "Free High-Speed Wi-Fi",
+      "LED Smart TV",
+      "In-Room Telephone",
+      "Blackout Curtains",
+      "Hair Dryer & Toiletries",
+      "24/7 Hot & Cold Water",
+      "Room Service"
+    ],
+    "images": [
+      "/media/rooms/room-navy-king-day.webp",
+      "/media/rooms/room-navy-king-evening.webp",
+      "/media/lobby/washroom-vanity-angle.webp"
+    ],
+    "ctaMessage": "Hello Sarovar Elite! I would like to enquire about the Deluxe Room. Please share availability and current tariff.",
+    "featured": true
+  },
+  {
+    "id": "elite",
+    "category": "Elite",
+    "name": "Elite Room",
+    "tagline": "Signature olive-velvet poise with botanical warmth",
+    "roomCount": 8,
+    "pricePerNight": 2999,
+    "priceUnit": "per night",
+    "maxGuests": 3,
+    "beds": "1 King Bed + Lounge",
+    "sizeSqFt": 310,
+    "view": "Balcony & NH 48 Horizon",
+    "accentColor": "#4A5E2E",
+    "description": "Defined by fluted ivory wall panels, custom botanical wallpaper, rattan-framed olive velvet seating, and floor-to-ceiling daylight opening to a fresh skyline perspective.",
+    "amenities": [
+      "Air Conditioning",
+      "King Bed & Orthopaedic Mattress",
+      "Olive Velvet Lounge Seating",
+      "Botanical Accent Wall",
+      "Rain Shower & Marble Washroom",
+      "Tea & Coffee Kettle",
+      "Free High-Speed Wi-Fi",
+      "LED Smart TV",
+      "Work Desk & Power Hub",
+      "Room Service"
+    ],
+    "images": [
+      "/media/rooms/suite-olive-wide.webp",
+      "/media/rooms/suite-olive-lounge.webp",
+      "/media/rooms/room-rattan-olive-corner.webp",
+      "/media/rooms/suite-olive-bed-detail.webp"
+    ],
+    "ctaMessage": "Hello Sarovar Elite! I would like to enquire about the Elite Room. Please share availability and current tariff.",
+    "featured": true
+  },
+  {
+    "id": "executive",
+    "category": "Executive",
+    "name": "Executive Room",
+    "tagline": "Generous layout with private balcony & evening glow",
+    "roomCount": 5,
+    "pricePerNight": 3499,
+    "priceUnit": "per night",
+    "maxGuests": 3,
+    "beds": "1 King Bed + Sit-Out",
+    "sizeSqFt": 350,
+    "view": "Private Balcony View",
+    "accentColor": "#16263B",
+    "description": "Designed for business stays and discerning couples who appreciate extra breathing room — featuring midnight-navy upholstered accents, a dusty-rose vanity sideboard, sliding glass doors, and a private furnished balcony.",
+    "amenities": [
+      "Air Conditioning",
+      "Private Furnished Balcony",
+      "King Bed & Midnight Bench",
+      "Marble Coffee Table & Armchair",
+      "Rain Shower Glass Enclosure",
+      "LED Backlit Vanity Mirror",
+      "Tea & Coffee Kettle",
+      "Free High-Speed Wi-Fi",
+      "Wardrobe & Wooden Hangers",
+      "Priority Room Service"
+    ],
+    "images": [
+      "/media/rooms/room-navy-suite-day.webp",
+      "/media/rooms/room-navy-balcony-view.webp",
+      "/media/rooms/room-private-balcony.webp",
+      "/media/rooms/room-navy-suite-evening.webp",
+      "/media/lobby/washroom-rain-shower.webp"
+    ],
+    "ctaMessage": "Hello Sarovar Elite! I would like to enquire about the Executive Room. Please share availability and current tariff.",
+    "featured": true
+  },
+  {
+    "id": "junior-suite",
+    "category": "Junior Suite",
+    "name": "Junior Suite",
+    "tagline": "Our finest sanctuary — separate living lounge & balcony",
+    "roomCount": 3,
+    "pricePerNight": 4499,
+    "priceUnit": "per night",
+    "maxGuests": 4,
+    "beds": "1 King Bed + Sofa Lounge",
+    "sizeSqFt": 440,
+    "view": "Panoramic Balcony View",
+    "accentColor": "#B55A2E",
+    "description": "An expansive corner-inspired residence blending serene sleep quarters with an inviting midnight-navy sofa lounge, ombre woven rug, sculpted tea table, slatted-wood marble bath, and private open-air balcony.",
+    "amenities": [
+      "Air Conditioning",
+      "Dedicated Living Lounge",
+      "Private Furnished Balcony",
+      "King Bed & Premium Down Pillows",
+      "Glass Rain Shower Suite",
+      "Hair Dryer & Branded Amenities",
+      "Tea & Coffee Station",
+      "Free High-Speed Wi-Fi",
+      "LED Smart TV",
+      "Complimentary Pure-Veg Breakfast",
+      "24/7 Priority Room Service"
+    ],
+    "images": [
+      "/media/rooms/suite-navy-sitting-area.webp",
+      "/media/rooms/suite-olive-lounge.webp",
+      "/media/rooms/room-private-balcony.webp",
+      "/media/lobby/washroom-rain-shower.webp"
+    ],
+    "ctaMessage": "Hello Sarovar Elite! I am interested in the Junior Suite. Please share availability, tariff, and offers.",
+    "featured": true
+  }
+]

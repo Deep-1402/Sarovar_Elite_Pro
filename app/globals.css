@@ -1,0 +1,232 @@
+@import "tailwindcss";
+
+/* ============================================================================
+   SAROVAR ELITE — DESIGN SYSTEM (Single Fixed Theme — ZERO Dark/Light Switch)
+   Sampled directly from Sarovar Elite's travertine floors, smoked walnut
+   paneling, olive velvet seating, exterior signage, brass wave chandelier,
+   flamed terracotta marble, and midnight-navy suite upholstery.
+   Distinct mood per page is achieved through surface choreography classes
+   (.theme-espresso, .theme-ivory, .theme-sand, .theme-olive, .theme-stone)
+   using ONE cohesive palette family.
+   ============================================================================ */
+
+@theme inline {
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+
+  /* ── Brand Palette ── */
+  --color-ivory: #f6f1e8;
+  --color-ivory-deep: #ede6d9;
+  --color-sand: #e8dfd0;
+  --color-stone: #f1ece3;
+  --color-espresso: #18120e;
+  --color-espresso-soft: #231a14;
+  --color-espresso-card: #2a2019;
+  --color-olive: #3f5224;
+  --color-olive-deep: #1f2814;
+  --color-olive-card: #29351b;
+  --color-olive-bright: #7d963a;
+  --color-brass: #c59b52;
+  --color-brass-light: #e0be7c;
+  --color-brass-dark: #97702e;
+  --color-terracotta: #b55a2e;
+  --color-prussian: #16263b;
+  --color-wine: #732330;
+
+  /* ── Inks ── */
+  --color-ink: #1b1511;
+  --color-ink-muted: #5d5146;
+  --color-ink-light: #f4efe6;
+  --color-ink-light-muted: #c2b7a8;
+
+  /* ── Lines & Elevation ── */
+  --color-line-light: rgba(27, 21, 17, 0.12);
+  --color-line-dark: rgba(244, 239, 230, 0.14);
+  --shadow-editorial: 0 24px 60px -28px rgba(24, 18, 14, 0.32);
+  --shadow-card-soft: 0 12px 36px -18px rgba(24, 18, 14, 0.18);
+  --shadow-brass: 0 10px 30px -12px rgba(197, 155, 82, 0.38);
+
+  /* ── Semantic Defaults (Ivory Architectural Base) ── */
+  --surface-bg: #f6f1e8;
+  --surface-elevated: #ece4d6;
+  --surface-ink: #1b1511;
+  --surface-muted: #5d5146;
+  --surface-accent: #3f5224;
+  --surface-accent-contrast: #f6f1e8;
+  --surface-line: rgba(27, 21, 17, 0.12);
+
+  /* ── Radii ── */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+}
+
+/* ── Global Base ──────────────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  background-color: #18120e;
+}
+
+body {
+  background-color: #f6f1e8;
+  color: #1b1511;
+  font-family: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-fraunces), Georgia, serif;
+  font-optical-sizing: auto;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+}
+
+:focus-visible {
+  outline: 2px solid #c59b52;
+  outline-offset: 2px;
+}
+
+::selection {
+  background-color: #3f5224;
+  color: #f6f1e8;
+}
+
+/* Subtle architectural grain (zero network requests!) */
+.grain-overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.045;
+  background-image: radial-gradient(rgba(255, 248, 232, 0.55) 0.6px, transparent 0.6px);
+  background-size: 4px 4px;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #18120e;
+}
+::-webkit-scrollbar-thumb {
+  background: #524234;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c59b52;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Dotted fine-dining menu leader */
+.menu-leader {
+  flex: 1;
+  min-width: 1rem;
+  border-bottom: 1px dotted rgba(224, 190, 124, 0.34);
+  transform: translateY(-4px);
+}
+
+/* Hover-only interactions gated for true pointer devices */
+@media (hover: hover) and (pointer: fine) {
+  .hover-lift {
+    transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-editorial);
+  }
+}
+
+/* Chef's Tasting Deck autoplay hairline (pauses smoothly on hover/focus/hidden tab) */
+@keyframes tastingProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+.tasting-progress-fill {
+  animation-name: tastingProgress;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+  will-change: transform;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ── Leaflet Overrides (Single Fixed Luxury Espresso/Warm Palette) ── */
+.leaflet-container {
+  background: #231a14 !important;
+  font-family: var(--font-manrope), system-ui, sans-serif !important;
+}
+.leaflet-popup-content-wrapper {
+  background: #1e1611 !important;
+  color: #f4efe6 !important;
+  border: 1px solid rgba(197, 155, 82, 0.45) !important;
+  border-radius: 0.75rem !important;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5) !important;
+}
+.leaflet-popup-tip {
+  background: #1e1611 !important;
+}
+.leaflet-control-zoom a {
+  background: #1e1611 !important;
+  color: #e0be7c !important;
+  border-color: rgba(197, 155, 82, 0.25) !important;
+}
+.leaflet-control-zoom a:hover {
+  background: #2d2119 !important;
+}
+
+/* ── Swiper Luxury Overrides ── */
+.swiper-pagination-bullet {
+  background: rgba(197, 155, 82, 0.45) !important;
+  opacity: 1 !important;
+  width: 7px !important;
+  height: 7px !important;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+.swiper-pagination-bullet-active {
+  background: #c59b52 !important;
+  width: 24px !important;
+  border-radius: 9999px !important;
+}
+.gallery-thumbs .swiper-slide {
+  opacity: 0.45;
+  transition: opacity 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
+  border: 2px solid transparent;
+}
+.gallery-thumbs .swiper-slide-thumb-active {
+  opacity: 1;
+  border-color: #c59b52;
+  transform: translateY(-2px);
+}

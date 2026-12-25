@@ -1,0 +1,107 @@
+[
+  {
+    "id": "the-sarovar-grand",
+    "name": "The Sarovar Grand",
+    "tagline": "Our flagship celebration hall for weddings, receptions & milestone galas",
+    "capacity": 300,
+    "capacityLabel": "Up to 300 Guests",
+    "areaSqFt": null,
+    "floor": "Banquet Level",
+    "pricePerEvent": null,
+    "priceUnit": "per event",
+    "idealFor": ["Weddings & Receptions", "Grand Engagements", "Corporate Conferences", "Social Galas"],
+    "seatings": [
+      { "label": "Theatre", "capacity": 300 },
+      { "label": "Reception / Floating", "capacity": 300 },
+      { "label": "Round-Table Banquet", "capacity": 180 },
+      { "label": "Cluster Workshop", "capacity": 140 }
+    ],
+    "description": "Designed to frame Navsari's proudest celebrations with a dedicated floral stage, warm architectural wall sconces, acoustic ceiling finishes, centralized air conditioning, and seamless pure-vegetarian catering straight from Sarovar Kathiyawadi's kitchen.",
+    "amenities": [
+      "Central Air Conditioning",
+      "Elevated Wedding & Event Stage",
+      "Custom Floral & Drape Styling",
+      "100% Pure-Veg In-House Catering",
+      "Ceiling-Mounted Projector",
+      "PA & Sound System Support",
+      "Direct Lift & Lobby Access",
+      "Guest Rooms in Same Building",
+      "Dedicated Event Coordinator",
+      "On-Site Parking"
+    ],
+    "images": [
+      "/media/banquet/banquet-wedding-stage.webp",
+      "/media/banquet/banquet-round-tables.webp"
+    ],
+    "ctaMessage": "Hello Sarovar Elite! I would like to enquire about booking The Sarovar Grand (up to 300 guests).",
+    "featured": true
+  },
+  {
+    "id": "the-olive-pavilion",
+    "name": "The Olive Pavilion",
+    "tagline": "Warm mid-scale hall tailored for family functions & corporate gatherings",
+    "capacity": 100,
+    "capacityLabel": "Up to 100 Guests",
+    "areaSqFt": null,
+    "floor": "Banquet Level",
+    "pricePerEvent": null,
+    "priceUnit": "per event",
+    "idealFor": ["Engagement & Sangeet", "Anniversary Dinners", "Corporate Seminars", "Baby Showers"],
+    "seatings": [
+      { "label": "Theatre", "capacity": 100 },
+      { "label": "Floating Celebration", "capacity": 100 },
+      { "label": "Round-Table Banquet", "capacity": 70 },
+      { "label": "U-Shape Seminar", "capacity": 45 }
+    ],
+    "description": "An intimate yet impressive space dressed in soft travertine panels, brushed-brass lighting, and linen-draped round tables — effortlessly shifting between lively family celebrations and sharp executive presentations.",
+    "amenities": [
+      "Central Air Conditioning",
+      "Flexible Round-Table Setup",
+      "100% Pure-Veg Buffet Catering",
+      "Audio-Visual Presentation Ready",
+      "Ambient Warm Sconce Lighting",
+      "Dedicated Pre-Function Area",
+      "Room Blocks for Outstation Guests",
+      "On-Site Parking"
+    ],
+    "images": [
+      "/media/banquet/banquet-round-tables.webp",
+      "/media/banquet/banquet-wedding-stage.webp"
+    ],
+    "ctaMessage": "Hello Sarovar Elite! I would like to enquire about The Olive Pavilion (up to 100 guests).",
+    "featured": true
+  },
+  {
+    "id": "the-heritage-salon",
+    "name": "The Heritage Salon",
+    "tagline": "Private architectural salon for intimate dinners, birthdays & boardroom meets",
+    "capacity": 50,
+    "capacityLabel": "Up to 50 Guests",
+    "areaSqFt": null,
+    "floor": "Executive Level",
+    "pricePerEvent": null,
+    "priceUnit": "per event",
+    "idealFor": ["Birthday Celebrations", "Private Family Dinners", "Executive Board Meetings", "Intimate Puja / Roka"],
+    "seatings": [
+      { "label": "Theatre", "capacity": 50 },
+      { "label": "Private Dining", "capacity": 40 },
+      { "label": "Boardroom", "capacity": 28 },
+      { "label": "Cocktail Lounge", "capacity": 50 }
+    ],
+    "description": "Our quietest private venue for close-knit moments that still deserve refined ambiance, attentive tableside hospitality, and bespoke pure-vegetarian menus curated to your family or team.",
+    "amenities": [
+      "Private Air-Conditioned Suite",
+      "Bespoke Table Styling",
+      "Custom Pure-Veg Set Menus",
+      "High-Speed Wi-Fi",
+      "Presentation Display Ready",
+      "Dedicated Service Captain",
+      "Discreet Lobby Access"
+    ],
+    "images": [
+      "/media/banquet/banquet-round-tables.webp"
+    ],
+    "ctaMessage": "Hello Sarovar Elite! I would like to enquire about The Heritage Salon (up to 50 guests).",
+    "featured": true
+  }
+]

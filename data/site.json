@@ -1,0 +1,101 @@
+{
+  "name": "Sarovar Elite",
+  "shortName": "Sarovar Elite",
+  "tagline": "Stay. Dine. Celebrate.",
+  "subTagline": "Contemporary boutique hospitality, pure-vegetarian Kathiyawadi dining & grand banquet spaces on NH 48, Navsari.",
+  "estYear": 1989,
+  "city": "Navsari",
+  "state": "Gujarat",
+  "address": "Kathiyawadi Restaurant, NH 48, Grid Rd, near Grid, opp. old Sarovar, Shastri Nagar, Shaileshnagar Society, Kabilpore, Navsari, Gujarat 396427",
+  "receptionHours": "Open 24 Hours · Dining & Banquet Desk Daily",
+  "checkIn": "12:00 PM",
+  "checkOut": "11:00 AM",
+  "totalRooms": 26,
+  "isPureVeg": true,
+  "pureVegLabel": "100% Pure Vegetarian",
+  "whatsappEnabled": false,
+  "whatsappDefaultMessage": "Hello Sarovar Elite! I would like to enquire about rooms, dining, or banquet halls in Navsari.",
+  "phones": [
+    {
+      "id": "reception",
+      "label": "Reception & Bookings",
+      "display": "+91 92745 88652",
+      "tel": "+919274588652",
+      "whatsappNumber": "919274588652",
+      "isPrimary": true
+    }
+  ],
+  "email": null,
+  "googleRating": null,
+  "googleReviewCount": null,
+  "googleReviewUrl": null,
+  "googleProfileUrl": null,
+  "googleMapsUrl": "https://www.google.com/maps/place/Sarovar+Elite,+Kathiyawadi+Restaurant,+NH+48,+Grid+Rd,+near+Grid,+opp.+old+Sarovar,+Shastri+Nagar,+Shaileshnagar+Society,+Kabilpore,+Navsari,+Gujarat+396427/data=!4m2!3m1!1s0x3be0f7084c7979e5:0xb6618f2419a1478e!18m1!1e1?utm_source=mstt_1&entry=gps&coh=192189&g_ep=CAESBzI2LjM5LjQYACDXggMq2wEsOTQyNjc3MjcsOTQyOTIxOTUsOTQyOTk1MzIsMTAwNzk2NDk4LDEwMDc5Nzc2MSwxMDA3OTY1MzUsMTAwODQwMDQ1LDEwMDc5NDUwNiw5NDI4MDU3Niw5NDIwNzM5NCw5NDIwNzUwNiw5NDIwODUwNiw5NDIxODY1Myw5NDIyOTgzOSw5NDI3NTE2OCw5NDI3OTYxOSwxMDA4MjUwMjUsMTAwODIwMjM3LDEwMDgyMjQ5NCwxMDA4Mjc5NzUsMTAwODM4MzU5LDEyMTgxNjQ2MSwxMDA4NDU5MzRCAklO&skid=532241c6-9b38-46ab-8cc7-db314d8a0ec3",
+  "mapCoordinates": {
+    "lat": 20.953,
+    "lng": 72.927,
+    "coordinatesVerified": false,
+    "note": "Approximate NH 48 Grid Rd, Kabilpore pin — replace with exact driveway coordinates anytime."
+  },
+  "socials": [
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/sarovar__elite",
+      "handle": "@sarovar__elite"
+    },
+    {
+      "platform": "facebook",
+      "url": null,
+      "handle": null
+    },
+    {
+      "platform": "youtube",
+      "url": null,
+      "handle": null
+    },
+    {
+      "platform": "twitter",
+      "url": null,
+      "handle": null
+    },
+    {
+      "platform": "tripadvisor",
+      "url": null,
+      "handle": null
+    }
+  ],
+  "nearbyLocations": {
+    "sectionLabel": { "index": "07", "label": "Connectivity" },
+    "heading": "Right Where Navsari Meets NH 48",
+    "description": "Positioned directly at Grid Road, Kabilpore — effortless highway arrivals and quick access to Navsari's railway station, commercial hubs, and coastal heritage.",
+    "locations": [
+      { "icon": "compass", "value": "Direct", "label": "NH 48 Highway Access", "highlight": true },
+      { "icon": "landmark", "value": "At Grid", "label": "Grid Road Junction", "highlight": true },
+      { "icon": "train", "value": "~10 Min", "label": "Navsari Railway Station", "highlight": false },
+      { "icon": "building", "value": "~5 Min", "label": "Kabilpore & City Centre", "highlight": false },
+      { "icon": "umbrella", "value": "~25 Min", "label": "Dandi Beach & Memorial", "highlight": false },
+      { "icon": "plane", "value": "~45 Min", "label": "Surat International Airport", "highlight": false }
+    ]
+  },
+  "ui": {
+    "bookNowLabel": "Reserve",
+    "callLabel": "Call Desk",
+    "enquireLabel": "Enquire Now",
+    "whatsappCtaLabel": "Book via WhatsApp",
+    "whatsappPickerTitle": "Choose WhatsApp Desk",
+    "whatsappFabLabel": "Chat with Sarovar Elite on WhatsApp",
+    "viewDetailsLabel": "Explore Suite",
+    "viewAllLabel": "View All",
+    "directionsLabel": "Open in Google Maps",
+    "priceOnRequestLabel": "Enquire for Tariff",
+    "customQuoteLabel": "Custom Quote",
+    "copyrightSuffix": "All rights reserved.",
+    "quickLinksHeading": "Explore",
+    "contactHeading": "Visit & Call",
+    "connectHeading": "Reservations",
+    "footerBlurb": "Born from a legacy of honest Gujarati hospitality since 1989 — elevated today into Navsari's contemporary address to stay, dine, and celebrate.",
+    "menuLabel": "Menu",
+    "closeLabel": "Close",
+    "loadingLabel": "Sarovar Elite"
+  }
+}

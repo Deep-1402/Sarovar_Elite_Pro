@@ -1,0 +1,402 @@
+[
+  {
+    "id": "rooms",
+    "label": "Rooms",
+    "description": "Warm walnut calm, olive-velvet seating, midnight lounges, and private balconies across 26 keys.",
+    "items": [
+      {
+        "id": "suite-olive-wide",
+        "type": "image",
+        "src": "/media/rooms/suite-olive-wide.webp",
+        "poster": null,
+        "alt": "Olive-velvet suite wide view with fluted ivory paneling, botanical headboard, and balcony doors",
+        "caption": "Botanical Olive Suite",
+        "orientation": "landscape",
+        "width": 1024,
+        "height": 768,
+        "featured": false
+      },
+      {
+        "id": "suite-olive-lounge",
+        "type": "image",
+        "src": "/media/rooms/suite-olive-lounge.webp",
+        "poster": null,
+        "alt": "Olive velvet sofa and marble coffee table with burnt-sienna abstract art inside Sarovar Elite",
+        "caption": "Elite Lounge Corner",
+        "orientation": "landscape",
+        "width": 1024,
+        "height": 768,
+        "featured": false
+      },
+      {
+        "id": "suite-olive-bed-detail",
+        "type": "image",
+        "src": "/media/rooms/suite-olive-bed-detail.webp",
+        "poster": null,
+        "alt": "Closer view of botanical wallpaper headboard, crisp white linens, and nightstand in the Elite Suite",
+        "caption": "Botanical Headboard Detail",
+        "orientation": "landscape",
+        "width": 1024,
+        "height": 768,
+        "featured": false
+      },
+      {
+        "id": "room-rattan-olive-corner",
+        "type": "image",
+        "src": "/media/rooms/room-rattan-olive-corner.webp",
+        "poster": null,
+        "alt": "Rattan-framed olive velvet armchair beside king bed and floral headboard accent wall",
+        "caption": "Cane & Olive Suite Accent",
+        "orientation": "landscape",
+        "width": 1400,
+        "height": 1234,
+        "featured": false
+      },
+      {
+        "id": "room-navy-suite-day",
+        "type": "image",
+        "src": "/media/rooms/room-navy-suite-day.webp",
+        "poster": null,
+        "alt": "Bright daylight Executive Suite with midnight-navy armchair, dresser, and king bed",
+        "caption": "Executive Suite · Daylight",
+        "orientation": "landscape",
+        "width": 1024,
+        "height": 768,
+        "featured": false
+      },
+      {
+        "id": "room-navy-suite-evening",
+        "type": "image",
+        "src": "/media/rooms/room-navy-suite-evening.webp",
+        "poster": null,
+        "alt": "Warm evening glow inside Executive Suite showing backlit walnut headboard and navy seating",
+        "caption": "Executive Suite · Evening Glow",
+        "orientation": "landscape",
+        "width": 1024,
+        "height": 683,
+        "featured": false
+      },
+      {
+        "id": "suite-navy-sitting-area",
+        "type": "image",
+        "src": "/media/rooms/suite-navy-sitting-area.webp",
+        "poster": null,
+        "alt": "Junior Suite living lounge featuring midnight-navy sofa, ombre rug, and marble coffee table",
+        "caption": "Junior Suite Living Lounge",
+        "orientation": "landscape",
+        "width": 1024,
+        "height": 768,
+        "featured": false
+      },
+      {
+        "id": "room-navy-king-day",
+        "type": "image",
+        "src": "/media/rooms/room-navy-king-day.webp",
+        "poster": null,
+        "alt": "Walnut and beige king bedroom with navy ottoman bench and blackout drapery",
+        "caption": "Deluxe King Room · Day",
+        "orientation": "landscape",
+        "width": 1024,
+        "height": 768,
+        "featured": false
+      },
+      {
+        "id": "room-navy-king-evening",
+        "type": "image",
+        "src": "/media/rooms/room-navy-king-evening.webp",
+        "poster": null,
+        "alt": "Calm evening lighting across king bed, walnut paneling, and cove ceiling",
+        "caption": "Deluxe King Room · Evening",
+        "orientation": "landscape",
+        "width": 1024,
+        "height": 683,
+        "featured": false
+      },
+      {
+        "id": "room-navy-balcony-view",
+        "type": "image",
+        "src": "/media/rooms/room-navy-balcony-view.webp",
+        "poster": null,
+        "alt": "King bedroom opening through full glass sliding doors to a private furnished balcony",
+        "caption": "Balcony Daylight View",
+        "orientation": "landscape",
+        "width": 1024,
+        "height": 768,
+        "featured": false
+      },
+      {
+        "id": "room-private-balcony",
+        "type": "image",
+        "src": "/media/rooms/room-private-balcony.webp",
+        "poster": null,
+        "alt": "Private open-air balcony with woven chairs, cone table, slatted ceiling, and NH 48 vista",
+        "caption": "Private Open-Air Balcony",
+        "orientation": "landscape",
+        "width": 1024,
+        "height": 768,
+        "featured": false
+      }
+    ]
+  },
+  {
+    "id": "lobby",
+    "label": "Lobby & Spaces",
+    "description": "Our NH 48 arrival facade, double-height atrium, sculpted brass chandelier, and marble rain-shower baths.",
+    "items": [
+      {
+        "id": "lobby-reception-chandelier",
+        "type": "image",
+        "src": "/media/lobby/lobby-reception-chandelier.webp",
+        "poster": null,
+        "alt": "Sculpted wave brass chandelier suspended above flamed terracotta marble reception desk",
+        "caption": "Reception & Wave Chandelier",
+        "orientation": "portrait",
+        "width": 512,
+        "height": 768,
+        "featured": false
+      },
+      {
+        "id": "lobby-atrium-lounge",
+        "type": "image",
+        "src": "/media/lobby/lobby-atrium-lounge.webp",
+        "poster": null,
+        "alt": "Double-height lobby atrium with curved midnight-navy and ivory sofas and mezzanine rail",
+        "caption": "Double-Height Atrium Lounge",
+        "orientation": "portrait",
+        "width": 512,
+        "height": 768,
+        "featured": false
+      },
+      {
+        "id": "exterior-facade-day",
+        "type": "image",
+        "src": "/media/lobby/exterior-facade-day.webp",
+        "poster": null,
+        "alt": "Daylight exterior facade of Sarovar Elite on NH 48 Grid Road in Kabilpore, Navsari",
+        "caption": "NH 48 Arrival Facade",
+        "orientation": "landscape",
+        "width": 1500,
+        "height": 1322,
+        "featured": false
+      },
+      {
+        "id": "lobby-entrance-planters",
+        "type": "image",
+        "src": "/media/lobby/lobby-entrance-planters.webp",
+        "poster": null,
+        "alt": "Architectural glass entry framed by three ceramic planters and lush tropical foliage",
+        "caption": "Welcome Planters & Entry",
+        "orientation": "portrait",
+        "width": 512,
+        "height": 768,
+        "featured": false
+      },
+      {
+        "id": "washroom-rain-shower",
+        "type": "image",
+        "src": "/media/lobby/washroom-rain-shower.webp",
+        "poster": null,
+        "alt": "Marble guest washroom featuring glass rain-shower enclosure, dusty-rose door, and backlit mirror",
+        "caption": "Rain Shower & Rose-Taupe Bath",
+        "orientation": "landscape",
+        "width": 1024,
+        "height": 768,
+        "featured": false
+      },
+      {
+        "id": "washroom-vanity-angle",
+        "type": "image",
+        "src": "/media/lobby/washroom-vanity-angle.webp",
+        "poster": null,
+        "alt": "Stone-marble vanity counter with slatted teak ceiling, hair dryer, and botanical toiletries",
+        "caption": "Marble Vanity & Teak Ceiling",
+        "orientation": "landscape",
+        "width": 1024,
+        "height": 768,
+        "featured": false
+      },
+      {
+        "id": "washroom-marble-portrait",
+        "type": "image",
+        "src": "/media/lobby/washroom-marble-portrait.webp",
+        "poster": null,
+        "alt": "Portrait view of spotless marble washroom with glowing circular mirror and warm ceiling",
+        "caption": "Spa-Style Guest Washroom",
+        "orientation": "portrait",
+        "width": 576,
+        "height": 768,
+        "featured": false
+      }
+    ]
+  },
+  {
+    "id": "banquet",
+    "label": "Banquet & Events",
+    "description": "Air-conditioned celebration venues tailored for 50, 100, and 300 guests under one roof.",
+    "items": [
+      {
+        "id": "banquet-wedding-stage",
+        "type": "image",
+        "src": "/media/banquet/banquet-wedding-stage.webp",
+        "poster": null,
+        "alt": "Wedding stage inside The Sarovar Grand featuring twin gold royal chairs, floral arch, and crimson platform",
+        "caption": "Signature Wedding Stage",
+        "orientation": "square",
+        "width": 1500,
+        "height": 1453,
+        "featured": false
+      },
+      {
+        "id": "banquet-round-tables",
+        "type": "image",
+        "src": "/media/banquet/banquet-round-tables.webp",
+        "poster": null,
+        "alt": "Champagne-linen round-table banquet seating illuminated by warm brass wall sconces",
+        "caption": "Round-Table Banquet Setup",
+        "orientation": "square",
+        "width": 1500,
+        "height": 1434,
+        "featured": false
+      }
+    ]
+  },
+  {
+    "id": "dining",
+    "label": "Dining",
+    "description": "Sarovar Kathiyawadi — cognac-leather dining, live wok craft, signature plates, and handcrafted mocktails.",
+    "items": [
+      {
+        "id": "dining-hall-interiors",
+        "type": "image",
+        "src": "/media/dining/dining-hall-interiors.webp",
+        "poster": null,
+        "alt": "Main restaurant dining hall dressed in cognac leather chairs, dark marble tables, and hanging ferns",
+        "caption": "Sarovar Kathiyawadi Dining Hall",
+        "orientation": "portrait",
+        "width": 512,
+        "height": 768,
+        "featured": false
+      },
+      {
+        "id": "dining-mocktail-counter",
+        "type": "image",
+        "src": "/media/dining/dining-mocktail-counter.webp",
+        "poster": null,
+        "alt": "Mocktail counter bar with fluted stone front, hanging greenery, and marble-top seating",
+        "caption": "Artisan Mocktail Counter",
+        "orientation": "portrait",
+        "width": 512,
+        "height": 768,
+        "featured": false
+      },
+      {
+        "id": "dining-signature-spread",
+        "type": "image",
+        "src": "/media/dining/dining-signature-spread.webp",
+        "poster": null,
+        "alt": "Complete pure-vegetarian table spread of curries, naan, starters, pasta, fried rice, and mocktails",
+        "caption": "Pure-Veg Feast Spread",
+        "orientation": "square",
+        "width": 1400,
+        "height": 1286,
+        "featured": false
+      },
+      {
+        "id": "dish-paneer-signature",
+        "type": "image",
+        "src": "/media/dining/dish-paneer-signature.webp",
+        "poster": null,
+        "alt": "Server presenting star-plated Special Sarovar Elite Paneer garnished with fresh herbs",
+        "caption": "Special Sarovar Elite Paneer",
+        "orientation": "landscape",
+        "width": 1400,
+        "height": 980,
+        "featured": false
+      },
+      {
+        "id": "dish-paneer-tikka-platter",
+        "type": "image",
+        "src": "/media/dining/dish-paneer-tikka-platter.webp",
+        "poster": null,
+        "alt": "Overhead close-up of smoky paneer tikka dipped in vibrant green mint chutney",
+        "caption": "Tandoor Paneer Tikka",
+        "orientation": "landscape",
+        "width": 1095,
+        "height": 825,
+        "featured": false
+      },
+      {
+        "id": "dish-pink-sauce-pasta",
+        "type": "image",
+        "src": "/media/dining/dish-pink-sauce-pasta.webp",
+        "poster": null,
+        "alt": "Pink sauce pasta topped with melted cheese, olives, and crisp garlic bread",
+        "caption": "Pink Sauce Pasta",
+        "orientation": "landscape",
+        "width": 1300,
+        "height": 1048,
+        "featured": false
+      },
+      {
+        "id": "dish-cheese-rice",
+        "type": "image",
+        "src": "/media/dining/dish-cheese-rice.webp",
+        "poster": null,
+        "alt": "Spiced vegetarian fried rice baked under melting cheese on a marble plate",
+        "caption": "Cheese-Baked Fried Rice",
+        "orientation": "landscape",
+        "width": 1300,
+        "height": 1008,
+        "featured": false
+      },
+      {
+        "id": "dish-garden-salad",
+        "type": "image",
+        "src": "/media/dining/dish-garden-salad.webp",
+        "poster": null,
+        "alt": "Freshly carved cucumber, carrot, beetroot, and tomato-rose garden salad bowl",
+        "caption": "Carved Garden Salad",
+        "orientation": "square",
+        "width": 1200,
+        "height": 1200,
+        "featured": false
+      },
+      {
+        "id": "mocktail-berry-coupe",
+        "type": "image",
+        "src": "/media/dining/mocktail-berry-coupe.webp",
+        "poster": null,
+        "alt": "Crimson berry coupe mocktail garnished with fresh citrus on black bar slate",
+        "caption": "Berry Coupe Mocktail",
+        "orientation": "landscape",
+        "width": 1200,
+        "height": 953,
+        "featured": false
+      },
+      {
+        "id": "mocktail-blue-citrus",
+        "type": "image",
+        "src": "/media/dining/mocktail-blue-citrus.webp",
+        "poster": null,
+        "alt": "Vibrant blue citrus mocktail with lemon wheel garnish served chilled",
+        "caption": "Blue Citrus Cooler",
+        "orientation": "landscape",
+        "width": 1200,
+        "height": 900,
+        "featured": false
+      },
+      {
+        "id": "dining-wok-flame",
+        "type": "image",
+        "src": "/media/dining/dining-wok-flame.webp",
+        "poster": null,
+        "alt": "High-flame live wok cooking inside the Sarovar Kathiyawadi kitchen",
+        "caption": "Live Wok Kitchen Craft",
+        "orientation": "portrait",
+        "width": 938,
+        "height": 1669,
+        "featured": false
+      }
+    ]
+  }
+]

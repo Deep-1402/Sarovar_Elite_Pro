@@ -1,0 +1,219 @@
+[
+  {
+    "file": "/media/rooms/suite-olive-wide.webp",
+    "w": 1024,
+    "h": 768,
+    "orientation": "landscape",
+    "kb": 59
+  },
+  {
+    "file": "/media/rooms/suite-olive-lounge.webp",
+    "w": 1024,
+    "h": 768,
+    "orientation": "landscape",
+    "kb": 109.4
+  },
+  {
+    "file": "/media/rooms/suite-olive-bed-detail.webp",
+    "w": 1024,
+    "h": 768,
+    "orientation": "landscape",
+    "kb": 55.6
+  },
+  {
+    "file": "/media/rooms/room-navy-king-day.webp",
+    "w": 1024,
+    "h": 768,
+    "orientation": "landscape",
+    "kb": 45.8
+  },
+  {
+    "file": "/media/rooms/room-navy-king-evening.webp",
+    "w": 1024,
+    "h": 683,
+    "orientation": "landscape",
+    "kb": 29.1
+  },
+  {
+    "file": "/media/rooms/suite-navy-sitting-area.webp",
+    "w": 1024,
+    "h": 768,
+    "orientation": "landscape",
+    "kb": 65.8
+  },
+  {
+    "file": "/media/rooms/room-navy-suite-day.webp",
+    "w": 1024,
+    "h": 768,
+    "orientation": "landscape",
+    "kb": 47
+  },
+  {
+    "file": "/media/rooms/room-navy-suite-evening.webp",
+    "w": 1024,
+    "h": 683,
+    "orientation": "landscape",
+    "kb": 32.1
+  },
+  {
+    "file": "/media/rooms/room-navy-balcony-view.webp",
+    "w": 1024,
+    "h": 768,
+    "orientation": "landscape",
+    "kb": 57.7
+  },
+  {
+    "file": "/media/rooms/room-private-balcony.webp",
+    "w": 1024,
+    "h": 768,
+    "orientation": "landscape",
+    "kb": 63.7
+  },
+  {
+    "file": "/media/rooms/room-rattan-olive-corner.webp",
+    "w": 1400,
+    "h": 1234,
+    "orientation": "landscape",
+    "kb": 146.8
+  },
+  {
+    "file": "/media/lobby/exterior-facade-day.webp",
+    "w": 1500,
+    "h": 1322,
+    "orientation": "landscape",
+    "kb": 175.7
+  },
+  {
+    "file": "/media/lobby/lobby-reception-chandelier.webp",
+    "w": 512,
+    "h": 768,
+    "orientation": "portrait",
+    "kb": 39.6
+  },
+  {
+    "file": "/media/lobby/lobby-atrium-lounge.webp",
+    "w": 512,
+    "h": 768,
+    "orientation": "portrait",
+    "kb": 35.9
+  },
+  {
+    "file": "/media/lobby/lobby-entrance-planters.webp",
+    "w": 512,
+    "h": 768,
+    "orientation": "portrait",
+    "kb": 57.1
+  },
+  {
+    "file": "/media/lobby/washroom-rain-shower.webp",
+    "w": 1024,
+    "h": 768,
+    "orientation": "landscape",
+    "kb": 97.9
+  },
+  {
+    "file": "/media/lobby/washroom-vanity-angle.webp",
+    "w": 1024,
+    "h": 768,
+    "orientation": "landscape",
+    "kb": 98.3
+  },
+  {
+    "file": "/media/lobby/washroom-marble-portrait.webp",
+    "w": 576,
+    "h": 768,
+    "orientation": "portrait",
+    "kb": 54.4
+  },
+  {
+    "file": "/media/banquet/banquet-wedding-stage.webp",
+    "w": 1500,
+    "h": 1453,
+    "orientation": "square",
+    "kb": 328.3
+  },
+  {
+    "file": "/media/banquet/banquet-round-tables.webp",
+    "w": 1500,
+    "h": 1434,
+    "orientation": "square",
+    "kb": 114.5
+  },
+  {
+    "file": "/media/dining/dining-hall-interiors.webp",
+    "w": 512,
+    "h": 768,
+    "orientation": "portrait",
+    "kb": 44.3
+  },
+  {
+    "file": "/media/dining/dining-mocktail-counter.webp",
+    "w": 512,
+    "h": 768,
+    "orientation": "portrait",
+    "kb": 48.1
+  },
+  {
+    "file": "/media/dining/dining-signature-spread.webp",
+    "w": 1400,
+    "h": 1286,
+    "orientation": "square",
+    "kb": 215.9
+  },
+  {
+    "file": "/media/dining/dish-paneer-signature.webp",
+    "w": 1400,
+    "h": 980,
+    "orientation": "landscape",
+    "kb": 62.9
+  },
+  {
+    "file": "/media/dining/dish-paneer-tikka-platter.webp",
+    "w": 1095,
+    "h": 825,
+    "orientation": "landscape",
+    "kb": 108.2
+  },
+  {
+    "file": "/media/dining/dish-pink-sauce-pasta.webp",
+    "w": 1300,
+    "h": 1048,
+    "orientation": "landscape",
+    "kb": 124.9
+  },
+  {
+    "file": "/media/dining/dish-cheese-rice.webp",
+    "w": 1300,
+    "h": 1008,
+    "orientation": "landscape",
+    "kb": 166.5
+  },
+  {
+    "file": "/media/dining/dish-garden-salad.webp",
+    "w": 1200,
+    "h": 1200,
+    "orientation": "square",
+    "kb": 117
+  },
+  {
+    "file": "/media/dining/mocktail-berry-coupe.webp",
+    "w": 1200,
+    "h": 953,
+    "orientation": "landscape",
+    "kb": 44
+  },
+  {
+    "file": "/media/dining/mocktail-blue-citrus.webp",
+    "w": 1200,
+    "h": 900,
+    "orientation": "landscape",
+    "kb": 46.8
+  },
+  {
+    "file": "/media/dining/dining-wok-flame.webp",
+    "w": 938,
+    "h": 1669,
+    "orientation": "portrait",
+    "kb": 445.7
+  }
+]
